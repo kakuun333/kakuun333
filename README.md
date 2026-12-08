@@ -1,6 +1,8 @@
 <p align="center">
   <img src="./Assets/Icons/Cpp.svg" height="60" alt="C++" />
   <img src="./Assets/Icons/Python.svg" height="60" alt="Python" />
+  <img src="./Assets/Icons/Lua.svg" height="60" alt="Lua" />
+  <img src="./Assets/Icons/Luau.svg" height="60" alt="Luau" />
 </p>
 
 <p align="center">
@@ -15,4 +17,5 @@
 
 <p align="center">
   <img src="./Assets/Icons/Godot.svg" height="60" alt="Godot" />
+  <img src="./Assets/Icons/ClipStudioPaintVersion5.png" height="60" alt="ClipStudioPaintVersion5" />
 </p>
